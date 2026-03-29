@@ -88,20 +88,6 @@ export function Hero() {
             </h1>
           </motion.div>
 
-          {/* Product image */}
-          <img
-            src="/src/app/images/shoes.png"
-            alt="Premium Shoes"
-            className="relative z-10 w-[500px] h-[500px] lg:w-[700px] lg:h-[700px] object-contain"
-            style={{
-              filter: "drop-shadow(0 0 1px rgba(0,0,0,0.1))",
-              imageRendering: "-webkit-optimize-contrast",
-              backfaceVisibility: "hidden",
-              WebkitFontSmoothing: "subpixel-antialiased",
-              maxWidth: "100%",
-            }}
-          />
-
           {/* DRK Text in front of shoes (fades in) - Dark themed */}
           <motion.div
             style={{
